@@ -86,7 +86,7 @@ async function load() {
 
 function render(invite) {
   const name = (invite.sender || "").trim();
-  $("title").textContent = name ? "הזמנה מ" + name + " להתאמן יחד" : "הזמנה להתאמן יחד";
+  $("title").textContent = name ? "הזמנה מ" + (/^[A-Za-z0-9]/.test(name) ? "-" : "") + name + " להתאמן יחד" : "הזמנה להתאמן יחד";
   $("code").textContent = invite.code;
   $("copy").onclick = () => copy(invite.code);
   $("open").href = "spotter://invite/" + invite.code;
