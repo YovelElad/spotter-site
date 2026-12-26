@@ -62,7 +62,10 @@
   .stores { display: flex; gap: 12px; align-items: center; }
   .store { display: block; height: clamp(40px, 12vw, 52px); }
   .store img { height: 100%; width: auto; display: block; }
-  .soon { opacity: .55; filter: grayscale(1); cursor: not-allowed; }
+  .store.android { position: relative; }
+  .beta { position: absolute; top: -9px; inset-inline-start: -6px; font-size: 12px; font-weight: 500; color: var(--bg); background: var(--accent); border-radius: 10px; padding: 0 8px; line-height: 19px; }
+  .under { font-size: 14px; color: var(--faint); margin: -10px 0 0; }
+  .under a { color: var(--accent); text-decoration: none; }
 
   .facts { display: flex; flex-wrap: wrap; gap: 8px 18px; padding: 0; margin: 0; list-style: none; color: var(--faint); font-size: 14px; }
   .facts li::before { content: "·"; color: var(--accent); margin-inline-end: 8px; }
@@ -102,8 +105,11 @@
         <a class="store" href="https://apps.apple.com/il/app/id6820072778" aria-label="להורדה מה־App Store">
           <img src="appstore-he.svg" alt="הורדה מה־App Store">
         </a>
-        <span class="store soon" role="link" aria-disabled="true" aria-label="Google Play, בקרוב"><img src="play-soon-he.png" alt=""></span>
+        <a class="store android" href="android/" aria-label="Google Play, גרסת בטא: איך מצטרפים">
+          <img src="play-he.png" alt=""><span class="beta" aria-hidden="true">בטא</span>
+        </a>
       </div>
+      <p class="under">באנדרואיד: גרסת בטא, <a href="android/">איך מצטרפים</a></p>
 
       <ul class="facts">
         <li>חינם</li>
@@ -123,5 +129,9 @@
     </nav>
   </footer>
 </main>
+<script>
+  // On Android the Play button comes first.
+  if (/android/i.test(navigator.userAgent)) { const s = document.querySelector(".stores"); s.prepend(s.querySelector(".android")); }
+</script>
 </body>
 </html>

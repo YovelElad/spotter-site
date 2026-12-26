@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Spotline לאנדרואיד</title>
+<meta name="description" content="Spotline באנדרואיד בבדיקה סגורה של גוגל. מצטרפים בשלושה צעדים.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://spotlineapp.com/android/">
+<meta property="og:site_name" content="Spotline">
+<meta property="og:title" content="Spotline לאנדרואיד">
+<meta property="og:description" content="יומן האימונים בעברית, עכשיו בבטא לאנדרואיד. מצטרפים בשלושה צעדים.">
+<meta property="og:image" content="https://spotlineapp.com/og.jpg">
+<meta property="og:locale" content="he_IL">
+<link rel="icon" href="/icon.png">
+<link rel="apple-touch-icon" href="/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;700&family=Righteous&display=swap">
+<style>
+  :root {
+    --bg: #0E0F11; --surface: #1A1D20; --raised: #23272B; --line: #272A2F;
+    --ink: #F6F7F8; --muted: #BAC0C7; --faint: #838990; --accent: #64CCD9; --on-accent: #0E0F11;
+    --font-body: "Rubik", "Arial Hebrew", system-ui, sans-serif;
+    --font-brand: "Righteous", "Rubik", system-ui, sans-serif;
+    color-scheme: dark;
+  }
+  html, body { background: var(--bg); color: var(--ink); margin: 0; }
+  body { font-family: var(--font-body); font-weight: 300; line-height: 1.55; }
+  a { color: inherit; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 10px; }
+  main { max-width: 520px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px));
+    padding-block: 28px 40px; display: flex; flex-direction: column; gap: 22px; }
+  .back { font-family: var(--font-brand); font-size: 22px; color: var(--accent); text-decoration: none; align-self: flex-start; }
+  h1 { font-size: clamp(30px, 8vw, 40px); font-weight: 700; line-height: 1.12; margin: 12px 0 0; text-wrap: balance; }
+  .why { font-size: 17px; color: var(--muted); margin: 0; }
+  ol { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+  li { display: grid; grid-template-columns: 34px minmax(0, 1fr); column-gap: 14px; row-gap: 4px; padding-block: 18px; border-top: 1px solid var(--line); }
+  li:first-child { border-top: 0; padding-top: 4px; }
+  .n { grid-row: span 3; width: 32px; height: 32px; border-radius: 50%; border: 1px solid rgba(100,204,217,.45); color: var(--accent); display: grid; place-items: center; font-weight: 500; }
+  .st { font-weight: 500; font-size: 18px; }
+  .sd { color: var(--muted); font-size: 15.5px; }
+  .btn { justify-self: start; margin-top: 8px; display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 22px; border-radius: 24px;
+    background: var(--accent); color: var(--on-accent); font-size: 16px; font-weight: 500; text-decoration: none; }
+  .btn.alt { background: var(--raised); color: var(--ink); }
+  .btn svg { width: 18px; height: 18px; flex: none; }
+  .play { justify-self: start; margin-top: 8px; display: block; height: 52px; }
+  .play img { height: 100%; width: auto; display: block; }
+  .help { font-size: 14.5px; color: var(--faint); background: var(--surface); border-radius: 16px; padding: 14px 16px; margin: 0; }
+  .help b { color: var(--muted); font-weight: 500; }
+  .help a { color: var(--accent); text-decoration: none; }
+  footer { border-top: 1px solid var(--line); padding-top: 16px; color: var(--faint); font-size: 13px; display: flex; gap: 18px; }
+  footer a { text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="/">Spotline</a>
+  <h1>Spotline לאנדרואיד</h1>
+  <p class="why">האפליקציה באנדרואיד בבדיקה סגורה של גוגל. מצטרפים פעם אחת, בשלושה צעדים, ומשם היא מתעדכנת כמו כל אפליקציה.</p>
+
+  <ol>
+    <li>
+      <span class="n">1</span>
+      <span class="st">הצטרפות לקבוצת הבודקים</span>
+      <span class="sd">עם אותו חשבון גוגל שמחובר לטלפון. (בעמוד הקבוצה, הכפתור ״הצטרפות לקבוצה״ נמצא למעלה.)</span>
+      <a class="btn" href="https://groups.google.com/g/spotline-testers" target="_blank" rel="noopener">הצטרפות לקבוצה
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>
+    </li>
+    <li>
+      <span class="n">2</span>
+      <span class="st">אישור בגוגל פליי</span>
+      <span class="sd">בעמוד שנפתח לוחצים על הכפתור להצטרפות לבדיקה.</span>
+      <a class="btn alt" href="https://play.google.com/apps/testing/com.yovelelad.spotter" target="_blank" rel="noopener">לעמוד הבדיקה
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>
+    </li>
+    <li>
+      <span class="n">3</span>
+      <span class="st">הורדה</span>
+      <span class="sd">אחרי כמה דקות האפליקציה מופיעה בגוגל פליי, כמו כל אפליקציה.</span>
+      <a class="play" href="https://play.google.com/store/apps/details?id=com.yovelelad.spotter" target="_blank" rel="noopener" aria-label="להורדה מ־Google Play"><img src="/play-he.png" alt="הורדה מ־Google Play"></a>
+    </li>
+  </ol>
+
+  <p class="help"><b>משהו לא עובד?</b> לרוב זה חשבון גוגל אחר בדפדפן. כדאי לפתוח את הקישורים בכרום, עם אותו חשבון שבטלפון. ואם עדיין לא, <a href="mailto:support@spotlineapp.com">support@spotlineapp.com</a></p>
+
+  <footer>
+    <a href="/privacy/">מדיניות פרטיות</a>
+    <a href="/support/">תמיכה</a>
+  </footer>
+</main>
+</body>
+</html>
